@@ -53,7 +53,7 @@ sense and some knowledge about basic *nix commands .
    <... system resumed> )                                                                                            = 0
    +++ exited (status 0) +++
    ``` 
-  * We can see ``access`` function that call file path , we need to call leviathan3 file but we have no permision .
+  * We can see ``access`` function that call file path , we need to call leviathan3 file but we have no permission.
   * If we created a file with space snprintf will read it as two files .
    ```
     __libc_start_main(0x804852b, 2, 0xffffd764, 0x8048610 <unfinished ...>
