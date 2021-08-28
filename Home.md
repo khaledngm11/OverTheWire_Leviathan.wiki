@@ -1,7 +1,7 @@
 # OverTheWire: Leviathan Walkthrough
 We will discuss Leviathan game walkthrough ,This wargame doesn't require any knowledge about programming - just a bit of common
 sense and some knowledge about basic *nix commands .
-* ssh Connection
+* ssh connection
 * level0
 * level1
 * level2
